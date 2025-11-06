@@ -1,6 +1,8 @@
 from django.urls import path, include
-from .views import blogListView
+from .views import BlogListView, BlogDetailView
 
 urlpatterns = [
-    path('', blogListView.as_view(), name="home"),
+    path('', BlogListView.as_view(), name="home"),
+
+    path("post/<int:pk>/", BlogDetailView.as_view(), name="post_detail"),
 ]

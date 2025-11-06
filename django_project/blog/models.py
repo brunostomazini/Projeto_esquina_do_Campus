@@ -12,7 +12,7 @@ class Post(models.Model):
     
 
     def __str__(self):
-        return self.title
+        return f"ID:{self.id} Title:{self.title} " 
     
     def get_absolute_id(self):
-        return reverse("post_detail", kwargs={pk:self.pk})
+        return reverse("post_detail", kwargs={pk:self.pk}) 
